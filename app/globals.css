@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --cream: #f5f0e8;
+  --espresso: #1a0f0a;
+  --mocha: #3d2314;
+  --latte: #c4956a;
+  --foam: #faf6f0;
+  --gold: #d4a853;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--espresso);
+  color: var(--cream);
+  -webkit-font-smoothing: antialiased;
+}
+::selection { background: var(--gold); color: var(--espresso); }
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: var(--espresso); }
+::-webkit-scrollbar-thumb { background: var(--latte); border-radius: 2px; }
+
+@layer utilities {
+  .text-gradient {
+    background: linear-gradient(135deg, #d4a853, #c4956a);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+}
